@@ -1,0 +1,6 @@
+flask
+flask-cors
+websockets
+pynput
+qrcode[pil]
+Pillow
